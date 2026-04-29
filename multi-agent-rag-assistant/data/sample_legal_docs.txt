@@ -1,0 +1,21 @@
+[DOC 1: Contract Interpretation]
+In contract disputes, courts generally interpret agreements according to the plain meaning of the text. 
+If the language is ambiguous, courts may consider extrinsic evidence such as negotiation history, course of dealing, and industry usage.
+
+[DOC 2: Negligence Standard]
+A negligence claim usually requires duty, breach, causation, and damages. 
+Courts evaluate whether the defendant acted as a reasonably prudent person under similar circumstances.
+
+[DOC 3: Summary Judgment]
+Summary judgment may be granted when there is no genuine dispute of material fact and the moving party is entitled to judgment as a matter of law. 
+The court views the evidence in the light most favorable to the non-moving party.
+
+[DOC 4: Employment Discrimination]
+Employment discrimination claims often require showing membership in a protected class, adverse employment action, and evidence suggesting discriminatory intent or disparate treatment.
+
+[DOC 5: Intellectual Property]
+Copyright protects original works of authorship fixed in a tangible medium. 
+Courts may analyze substantial similarity, access, and fair use when evaluating infringement claims.
+
+[DOC 6: Legal Citation]
+Legal research systems should return relevant authority with citations, including case names, statutes, regulations, and procedural posture where available.
