@@ -1,0 +1,2 @@
+I built a multi-agent RAG pipeline where each agent has a distinct role: a retriever agent performs hybrid search over documents, a summarizer agent extracts key evidence, and a reasoning agent generates a structured, explainable answer with citations and reliability notes. 
+The system is designed to minimize hallucination and support decision-making by grounding outputs in real data rather than relying solely on LLM generation.
